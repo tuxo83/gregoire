@@ -13,7 +13,7 @@ import { transcribe, keep } from '../src/transcribe.mjs';
 import { extract } from '../src/extract.mjs';
 import { checkItems, keepAside } from '../src/check.mjs';
 
-export const VERSION = '0.2.0';
+export const VERSION = '0.2.1-next.1';
 const [verb, ...rest] = process.argv.slice(2);
 const opt = (name, d) => { const i = rest.indexOf(name); if (i < 0) return d; const v = rest[i + 1]; rest.splice(i, 2); return v; };
 const env = { ...process.env, RECITS_STT_API_KEY: process.env.RECITS_STT_API_KEY || process.env.RECITS_API_KEY };

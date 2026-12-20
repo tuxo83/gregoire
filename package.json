@@ -1,6 +1,6 @@
 {
   "name": "gregoire",
-  "version": "0.2.0",
+  "version": "0.2.1-next.1",
   "repository": { "type": "git", "url": "git+https://github.com/tuxo83/gregoire.git" },
   "description": "From voices to a story, and nobody rewrites what was said: transcribe, list what was said with its exact words, check each word, then tell.",
   "type": "module",
